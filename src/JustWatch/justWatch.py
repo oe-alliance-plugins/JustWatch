@@ -21,6 +21,8 @@ HEADER = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:10.0.1)'}
 ICON_URL = 'https://images.justwatch.com'
 WATCHLIST = '/etc/enigma2/justWatch/justWatch.json'
 DEBUG_LOG = '/tmp/justwatch-debug.log'
+# The players for these services exist on DreamOS only.
+AMAZONDREAM = NETFLIXDREAM = DISNEYDREAM = False
 
 
 def debug_log(message):
